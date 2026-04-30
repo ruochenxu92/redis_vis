@@ -1,0 +1,16 @@
+{
+  "name": "redis-creator-dashboard",
+  "version": "1.0.0",
+  "description": "Web app to display local Redis key-value data (Creator GMV leaderboard)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "redis": "^4.6.13",
+    "cors": "^2.8.5"
+  }
+}
